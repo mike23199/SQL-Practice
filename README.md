@@ -10,7 +10,7 @@ The repository is organized by database, with SQL files grouped by topic and dif
 
 ```text
 SQL-Practice/
-│
+│ 
 ├── README.md
 │
 ├── world/
